@@ -1,0 +1,18 @@
+fan-out-agents
+
+This project contains a modified version of skills/dispatching-parallel-agents/
+(SKILL.md) from https://github.com/obra/superpowers,
+Copyright (c) 2025 Jesse Vincent, licensed under the MIT License (see LICENSE).
+
+Modified by Rayen Kamta / GeeksDoByte (Rayen@geeksdobyte.com), 2026.
+
+Changes: renamed; rewrote as a shorter, self-contained SKILL.md; replaced the
+Graphviz decision diagram and the duplicated "when to use" / "don't use" /
+"when NOT to use" sections with a single four-question independence check
+(shared files, shared runtime state, cascading causes, unknown problem);
+replaced the long example prompt and the "real example from session" with one
+Goal/Context/Scope/Constraints/Return brief template; condensed the
+common-mistakes list into one line; merged "review and integrate" and
+"verification" into one integration checklist; added guidance on agent count,
+per-task worktrees for parallel edits, overlap detection with git, and
+spot-checking for shortcuts such as skipped tests or raised timeouts.
